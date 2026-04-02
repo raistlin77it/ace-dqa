@@ -97,7 +97,7 @@ static void initSprites() {
 // sprite chain
 	
  	offset = s_pSprite0Data->BytesPerRow * 16 ; // the image has 1 blank row + 15 row actual sprite image + 1 blank row + 15 row actual sprite image
-									   // so this is the offset to the other clank+sprite bitmap (or i think)	
+									   // so this is the offset to the other blank+sprite bitmap row (or i think)	
 
 
 	UWORD uwVStart = s_pView->ubPosY + 120;		//
