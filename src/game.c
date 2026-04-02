@@ -96,14 +96,15 @@ static void initSprites() {
 
 // sprite chain
 	
- 	offset = s_pSprite0Data->BytesPerRow * 16 ;
+ 	offset = s_pSprite0Data->BytesPerRow * 16 ; // the image has 1 blank row + 15 actual sprite image + 1 blank row + 15 actual sprite image
+									   // so this is the offset to the other clank+sprite bitmap (or i think)	
 
 
 	UWORD uwVStart = s_pView->ubPosY + 120;		//
 	UWORD uwVStop = uwVStart + 16;				// reuse of sprite 0		
 	UWORD uwHStart = s_pView->ubPosX - 1 + 150; 	//
 
-	//	like the sprite source in ace
+	//	like the sprite source in ace 
    	tHardwareSpriteHeader *pHeader = (tHardwareSpriteHeader*)(s_pSprite0Data->Planes[offset]);
 	pHeader->uwRawPos = ((uwVStart << 8) | ((uwHStart) >> 1));
 	pHeader->uwRawCtl = (UWORD) (
