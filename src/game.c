@@ -106,6 +106,7 @@ static void initSprites() {
 
 	//	like the sprite source in ace 
    	tHardwareSpriteHeader *pHeader = (tHardwareSpriteHeader*)(s_pSprite0Data->Planes[offset]);
+	
 	pHeader->uwRawPos = ((uwVStart << 8) | ((uwHStart) >> 1));
 	pHeader->uwRawCtl = (UWORD) (
 		(uwVStop << 8) |
